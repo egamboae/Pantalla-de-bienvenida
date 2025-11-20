@@ -2,18 +2,27 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Bienvenida Animada</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pantalla de Bienvenida + Snake</title>
     <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 
-    <h2>Ingresa tu nombre:</h2>
+    <div id="login">
+        <h2>Bienvenidos al gusano de la muerte</h2>
+        <input type="text" id="nombre" placeholder="Ingrese su nombre"><br><br>
+        <input type="password" id="password" placeholder="Ingrese contraseña"><br><br>
 
-    <input type="text" id="nombre" placeholder="Escribe tu nombre">
-    <button id="btnIngresar">Ingresar</button>
+        <button id="btnIngresar">Ingresar</button>
 
-    <h3 id="mensaje" class="oculto"></h3>
+        <p id="mensaje"></p>
+    </div>
 
-    <script src="pantalla.js".js></script>
+    <div id="gameContainer" class="oculto">
+        <h2>No mueras crack🎮</h2>
+        <canvas id="snakeCanvas" width="400" height="400"></canvas>
+    </div>
+
+    <script src="pantalla.js"></script>
 </body>
 </html>
